@@ -5,17 +5,72 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IRONRESET — E-posta Doğrulandı</title>
   <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0d1117; color: #f0f6fc; font-family: system-ui, sans-serif; padding: 24px; text-align: center; }
-    .card { max-width: 420px; background: #161b22; border: 1px solid #30363d; border-radius: 16px; padding: 32px 24px; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #0d1117;
+      color: #f0f6fc;
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 24px;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 16px;
+      padding: 32px 24px;
+      box-sizing: border-box;
+    }
     h1 { margin: 0 0 12px; font-size: 22px; color: #58a6ff; }
-    p { margin: 0; color: #8b949e; line-height: 1.5; }
+    p { margin: 0; color: #8b949e; line-height: 1.5; font-size: 15px; }
+    .sub { margin-top: 10px; font-size: 13px; color: #6e7681; }
+    .btn {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 12px 24px;
+      background: #238636;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      border-radius: 10px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .btn:active { opacity: 0.9; }
+    .play-link {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 13px;
+      color: #58a6ff;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
   <div class="card">
     <h1>✓ E-posta Doğrulandı</h1>
-    <p>IRONRESET hesabın onaylandı. Bu sayfayı kapatıp uygulamaya dönebilirsin.</p>
-    <p style="margin-top:12px;font-size:13px;">Your email has been verified. You can close this page and return to the app.</p>
+    <p>IRONRESET hesabın onaylandı. Aşağıdaki butona dokunarak uygulamaya dönebilirsin.</p>
+    <p class="sub">Your email has been verified. Tap below to return to IRONRESET.</p>
+
+    <a
+      class="btn"
+      href="intent://verified#Intent;scheme=com.ironreset.app;package=com.ironreset.app;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.ironreset.app;end"
+    >
+      IRONRESET'i Aç
+    </a>
+
+    <a
+      class="play-link"
+      href="https://play.google.com/store/apps/details?id=com.ironreset.app"
+    >
+      Google Play'de Görüntüle / Open on Google Play
+    </a>
   </div>
 </body>
 </html>
